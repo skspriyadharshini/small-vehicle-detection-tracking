@@ -239,3 +239,18 @@ small-vehicle-tracking/
 - A detection with both bounding-box dimensions below 40 pixels is treated as a small detection for analysis.
 - Vehicle movement is estimated using changes in observed bounding-box center positions.
 - The current tracking configuration uses a fixed distance threshold and track lifecycle parameters.
+
+## Input Video and Attribution
+
+The traffic video used for this project was downloaded from Pexels.
+
+- **Video:** [Vehicles Travelling And Flow Of Traffic On The Road](https://www.pexels.com/video/vehicles-travelling-and-flow-of-traffic-on-the-road-3691658/)
+- **Creator:** Ha Dong Nguyen
+- **Source:** Pexels
+- **Original resolution:** 1920 × 1080
+- **Original frame rate:** 59.94 FPS
+- **Duration:** Approximately 44 seconds
+
+The original video was resized to 1280 × 720 and converted to 10 FPS for this project.
+
+The video is used for educational and vehicle detection and tracking purposes.
