@@ -1,0 +1,29 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# YOLO model weights
+*.pt
+
+# Input videos
+videos/
+
+# Temporary output files
+outputs/*
+!outputs/tracked_output_v2.mp4
+!outputs/multiple_frame_comparison.jpg
+
+# Empty or temporary tracking output
+outputs/tracked_output.mp4
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
