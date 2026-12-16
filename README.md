@@ -164,7 +164,7 @@ The system currently supports offline video processing rather than real-time tra
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/skspriyadharshini/small-vehicle-detection-tracking.git
 cd small-vehicle-tracking
 ```
 
